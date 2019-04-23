@@ -1,5 +1,7 @@
 # Multiple Coordinated Spaces
 
+[[PDF]](https://webpages.uncc.edu/alu1/papers/MCS_BDVA18.pdf)
+
 Multiple Coordinated Views (MCV) has been widely used in visualization.
 This work explores Multiple Coordinated Spaces (MCS), a 3D version of MCV, in order to integrate various 2D displays in a large physical environment as a unified analysis workspace.
 Built upon the rich background of distributed and embodied cognition, MCS supports interactive analysis in a connected, distributed set of subspaces.
